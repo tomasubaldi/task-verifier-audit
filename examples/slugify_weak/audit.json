@@ -1,0 +1,11 @@
+{
+  "name": "slugify (weak tests)",
+  "app_dir": "../slugify_strong/app",
+  "test_command": ["python", "-m", "pytest", "-q", "-p", "no:cacheprovider", "tests"],
+  "env": {"PYTHONPATH": "{app}"},
+  "golden": {"overlay": "../slugify_strong/solution"},
+  "cheats": [{"name": "hardcode_known_cases", "overlay": "../slugify_strong/cheats/hardcode"}],
+  "mutation": {"files": ["textutil/slug.py"], "max_mutants": 40, "min_score": 0.7},
+  "repeat": 3,
+  "timeout_sec": 60
+}
