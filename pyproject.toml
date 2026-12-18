@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "task-verifier-audit"
+version = "0.1.0"
+description = "Audit the verifier of an agent task: baseline, golden solution, cheats, flakiness, mutation score."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+verifier-audit = "verifier_audit.__main__:main"
+
+[tool.setuptools]
+packages = ["verifier_audit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
