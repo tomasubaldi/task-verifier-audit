@@ -4,8 +4,7 @@ A small Python CLI that audits the **verifier** of an agent / RL task. Writing a
 easy part; knowing that its grader is fair and hard to game is the hard part. This tool
 automates the first checks I would do by hand.
 
-> **Honest scope.** A learning project, drafted with AI assistance (Claude) and reviewed by me.
-> It is a minimal tool (standard library only), not a replacement for a real harness, and it
+> **Honest scope.** A learning project. It is a minimal tool (standard library only), not a replacement for a real harness, and it
 > has only been tried on the two tiny examples in `examples/`.
 
 ## What it checks
